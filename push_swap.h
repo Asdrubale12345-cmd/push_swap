@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:24:49 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/11 14:59:42 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/14 18:14:23 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,5 +46,8 @@ void	rr(t_stack **a, t_stack **b);
 void	rra(t_stack **a);
 void	rrb(t_stack **b);
 void	rrr(t_stack **a, t_stack **b);
+int		is_valid_number(char *str);
+int		ft_atoi_check(const char *nptr, int *result);
+int		ft_check_duplicates(t_stack *stack);
 
 #endif
