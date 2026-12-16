@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 16:19:36 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/11 16:15:44 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/16 09:52:19 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,4 +47,35 @@ void	ft_stack_add_front(t_stack **stack, t_stack *nuovo_nodo)
 		return ;
 	nuovo_nodo->next = *stack;
 	*stack = nuovo_nodo;
+}
+
+
+static t_stack	*free_stack_error(t_stack **stack)
+{
+	ft_stack_clear(stack);
+	return (NULL);
+}
+
+t_stack	*ft_stack_init(int argc, char **argv)
+{
+	t_stack	*stack;
+	t_stack	*new_node;
+	int		value;
+	int		i;
+
+	stack = NULL;
+	i = 1;
+	while (i < argc)
+	{
+		if (!ft_atoi_safe(argv[i], &value))
+			return (free_stack_error(&stack));
+		new_node = ft_stack_new(value);
+		if (!new_node)
+			return (free_stack_error(&stack));
+		ft_stack_add_back(&stack, new_node);
+		i++;
+	}
+	if (!ft_check_duplicates(stack))
+		return (free_stack_error(&stack));
+	return (stack);
 }
