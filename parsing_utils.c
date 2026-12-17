@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 18:05:42 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/14 18:13:50 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:13:36 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,9 +34,9 @@ int	is_valid_number(char *str)
 
 int	ft_atoi_check(const char *nptr, int *result)
 {
-	int	segno;
+	int		segno;
 	long	ris;
-	int	i;
+	int		i;
 
 	i = 0;
 	segno = 1;
@@ -59,7 +59,6 @@ int	ft_atoi_check(const char *nptr, int *result)
 	*result = (int)(ris * segno);
 	return (1);
 }
-
 
 int	ft_check_duplicates(t_stack *stack)
 {

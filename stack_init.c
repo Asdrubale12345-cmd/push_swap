@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 16:19:36 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/16 13:48:53 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:12:20 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,6 @@ void	ft_stack_add_front(t_stack **stack, t_stack *nuovo_nodo)
 	nuovo_nodo->next = *stack;
 	*stack = nuovo_nodo;
 }
-
 
 static t_stack	*free_stack_error(t_stack **stack)
 {
