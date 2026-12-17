@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 10:59:59 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/16 11:47:29 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:22:30 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,3 +24,5 @@ void	ft_update_positions(t_stack *stack)
 		stack = stack->next;
 	}
 }
+/*questo serve per modificare le posizioni via via che si
+eseguono operazioni*/

@@ -105,3 +105,6 @@ int	main(int argc, char **argv)
 	}
 	return (0);
 }
+
+/*main puoi anche cancellarlo e fartelo generare 
+serve per fare le prove*/

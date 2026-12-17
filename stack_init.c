@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 16:19:36 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:12:20 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:35:14 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,3 +78,5 @@ t_stack	*ft_stack_init(int argc, char **argv)
 		return (free_stack_error(&stack));
 	return (stack);
 }
+/* classiche funzioni prese un po' da libft per
+inizializzare lo stack tipo addfront*/

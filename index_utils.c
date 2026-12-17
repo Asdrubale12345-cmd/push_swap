@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 10:00:57 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/16 10:02:53 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:19:59 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,3 +33,5 @@ void	ft_assign_index(t_stack *stack)
 		corrente = corrente->next;
 	}
 }
+/* a ogni numero e quindui nodo dello stack gli assegna
+un indice ovvero quello dove si dovra trovare alla fine*/

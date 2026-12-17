@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 14:13:05 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:13:02 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:34:44 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,3 +22,4 @@ int	ft_is_sorted(t_stack *stack)
 	}
 	return (1);
 }
+/*funzione che guarda se lo stack e ordinato o no*/

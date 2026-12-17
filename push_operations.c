@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 17:13:10 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/11 12:19:27 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:36:59 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,3 +39,5 @@ void	pb(t_stack **a, t_stack **b)
 	push_stack(a, b);
 	write(1, "pb\n", 3);
 }
+/*mette  il primo elemento di a e lo mette in b sopra
+o viceversa */

@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:10:37 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:11:33 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:32:02 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,3 +24,4 @@ Perché sceglierlo?
 - È espressamente suggerita dal subject.
 
 O COMUNQUE SCEGLIERE QUELLO CHE SI PREFERISCE
+GUARDA ANCHE VIDEO YOUTUBE/CLAUDIO

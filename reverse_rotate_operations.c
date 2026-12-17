@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 12:32:59 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/11 12:34:12 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:38:51 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,3 +53,5 @@ void	rrr(t_stack **a, t_stack **b)
 	if (cambiato)
 		write(1, "rrr\n", 4);
 }
+/* contrario di rotate e basta, l'ultimo  diventa il primo
+e tutti gli altri fanno +1 in basso es 1 2 5 diventa 5 1 2*/

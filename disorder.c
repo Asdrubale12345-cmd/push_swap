@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 13:49:57 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:12:39 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:19:04 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,3 +38,6 @@ double	ft_disorder(t_stack *stack)
 		return (0.0);
 	return ((double)errori / (double)coppie_totali);
 }
+/* funzione semplice che calcolq il disordine, presa
+dal subject e riaggiustata un  po' il disordine e un numero
+d 0.0 a 1 quindi double o float*/

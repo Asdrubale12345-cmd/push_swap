@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 18:05:42 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:13:36 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:21:47 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ int	is_valid_number(char *str)
 	}
 	return (1);
 }
-
+/*funzione per controllare se e' valido il numero*/
 int	ft_atoi_check(const char *nptr, int *result)
 {
 	int		segno;
@@ -59,6 +59,8 @@ int	ft_atoi_check(const char *nptr, int *result)
 	*result = (int)(ris * segno);
 	return (1);
 }
+/* atoi mi serve per capire se la stringa che gli passi
+e valida oppure no*/
 
 int	ft_check_duplicates(t_stack *stack)
 {
@@ -79,3 +81,4 @@ int	ft_check_duplicates(t_stack *stack)
 	}
 	return (1);
 }
+/*controllo duplicati perche non ci possono essere*/

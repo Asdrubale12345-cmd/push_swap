@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 12:28:18 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/11 12:33:16 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:38:01 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,3 +51,5 @@ void	rr(t_stack **a, t_stack **b)
 	if (cambiato)
 		write(1, "rr\n", 3);
 }
+/*prende il primo elemento e lo  mette in fondo tutti
+gli altri fanno -1 pos in alto, quindi 5 1 2 diventa 1 2 5*/

@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:10:57 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:11:28 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:31:56 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,3 +25,4 @@ Perché sceglierlo?
 - Ha complessità O(n log n) nel modello richiesto.
 
 O COMUNQUE SCEGLIERE QUELLO CHE SI PREFERISCE
+GUARDA ANCHE VIDEO YOUTUBE/CLAUDIO

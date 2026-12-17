@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 17:10:22 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/10 17:15:18 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:34:17 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,3 +62,5 @@ void	ss(t_stack **a, t_stack **b)
 	if (cambiato)
 		write(1, "ss\n", 3);
 }
+
+/*funzione di swap ovvero scambia i primi 2 in alto*/

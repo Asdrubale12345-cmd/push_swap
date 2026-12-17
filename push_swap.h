@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:24:49 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/16 14:13:36 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/17 12:22:54 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,8 @@
 # include <unistd.h>
 
 /*
-
+la struct e' semplice ha poi valori percio' non rende il progetto
+molto difficile
 */
 
 typedef struct s_stack
