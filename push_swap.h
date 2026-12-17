@@ -6,7 +6,7 @@
 /*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:24:49 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/16 13:52:45 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/16 14:13:36 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,5 +52,5 @@ int		ft_check_duplicates(t_stack *stack);
 t_stack	*ft_stack_init(int argc, char **argv);
 void	ft_assign_index(t_stack *stack);
 double	ft_disorder(t_stack *stack);
-
+int		ft_is_sorted(t_stack *stack);
 #endif
