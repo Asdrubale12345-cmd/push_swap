@@ -1,5 +1,5 @@
 
-#include "push_swap.h"
+/*#include "push_swap.h"
 #include <stdio.h>
 
 void	print_stack(char *name, t_stack *stack)
@@ -104,7 +104,7 @@ int	main(int argc, char **argv)
 		stack = stack->next;
 	}
 	return (0);
-}
+}*/
 
 /*main puoi anche cancellarlo e fartelo generare 
 serve per fare le prove*/

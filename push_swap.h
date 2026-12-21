@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:24:49 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:22:54 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/21 13:05:14 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@
 # include <stdlib.h>
 # include <limits.h>
 # include <unistd.h>
+# include <stdio.h>
 
 /*
 la struct e' semplice ha poi valori percio' non rende il progetto
@@ -54,4 +55,6 @@ t_stack	*ft_stack_init(int argc, char **argv);
 void	ft_assign_index(t_stack *stack);
 double	ft_disorder(t_stack *stack);
 int		ft_is_sorted(t_stack *stack);
+
+void	selection_min_sort(t_stack **a, t_stack **b);
 #endif

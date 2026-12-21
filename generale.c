@@ -1,4 +1,4 @@
-Modalità benchmark
+/*Modalità benchmark
 Da fare
 File consigliato: benchmark.c
 
@@ -58,4 +58,4 @@ README.md
 - Istruzioni di utilizzo.
 - Spiegazione delle quattro strategie.
 - Motivazione delle soglie adattive.
-- Complessità di tempo e spazio.
+- Complessità di tempo e spazio.*/

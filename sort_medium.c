@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   sort_medium.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:10:37 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:32:02 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/21 13:00:38 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-Algoritmo consigliato: Chunk Sort
+/*Algoritmo consigliato: Chunk Sort
 Come funziona:
 1. Calcola il numero di chunk, circa √n.
 2. Divide gli indici in gruppi.
@@ -24,4 +24,4 @@ Perché sceglierlo?
 - È espressamente suggerita dal subject.
 
 O COMUNQUE SCEGLIERE QUELLO CHE SI PREFERISCE
-GUARDA ANCHE VIDEO YOUTUBE/CLAUDIO
+GUARDA ANCHE VIDEO YOUTUBE/CLAUDIO*/

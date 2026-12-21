@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   stack_init.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 16:19:36 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:35:14 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/21 13:02:12 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ t_stack	*ft_stack_init(int argc, char **argv)
 	i = 1;
 	while (i < argc)
 	{
-		if (!ft_atoi_safe(argv[i], &value))
+		if (!ft_atoi_check(argv[i], &value))
 			return (free_stack_error(&stack));
 		new_node = ft_stack_new(value);
 		if (!new_node)
