@@ -6,7 +6,7 @@
 /*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:09:51 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/21 13:14:18 by rpassann         ###   ########.fr       */
+/*   Updated: 2026/12/21 16:26:11 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,7 @@ void	selection_min_sort(t_stack **a, t_stack **b)
 			while (pos-- > 0)
 				ra(a);
 		}
-		else 
+		else
 		{
 			while (pos++ < size)
 				rra(a);
@@ -63,8 +63,8 @@ void	selection_min_sort(t_stack **a, t_stack **b)
 		pa(a, b);
 }
 
-/*Main per testare la funzione di sorting
-int	main(int argc, char **argv)
+/*Main per testare la funzione di sorting*/
+/*int	main(int argc, char **argv)
 {
 	t_stack	*a;
 	t_stack	*b;

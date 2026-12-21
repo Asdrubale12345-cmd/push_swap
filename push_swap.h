@@ -6,7 +6,7 @@
 /*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:24:49 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/21 13:05:14 by rpassann         ###   ########.fr       */
+/*   Updated: 2026/12/21 16:04:54 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,4 +57,5 @@ double	ft_disorder(t_stack *stack);
 int		ft_is_sorted(t_stack *stack);
 
 void	selection_min_sort(t_stack **a, t_stack **b);
+void	range_based_sorting(t_stack **a, t_stack **b);
 #endif

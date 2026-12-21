@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing_utils.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 18:05:42 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:21:47 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/21 16:26:41 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,7 @@ int	is_valid_number(char *str)
 	}
 	return (1);
 }
+
 /*funzione per controllare se e' valido il numero*/
 int	ft_atoi_check(const char *nptr, int *result)
 {
