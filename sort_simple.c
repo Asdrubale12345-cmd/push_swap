@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-Algoritmo consigliato: Selection Sort adattato
+/*Algoritmo consigliato: Selection Sort adattato
 Come funziona:
 1. Cerca il numero più piccolo in A.
 2. Lo porta in cima ad A.
@@ -24,4 +24,4 @@ Perché sceglierlo?
 - Ha complessità O(n²).
 
 O COMUNQUE SCEGLIERE QUELLO CHE SI PREFERISCE
-GUARDA ANCHE VIDEO YOUTUBE/CLAUDIO
+GUARDA ANCHE VIDEO YOUTUBE/CLAUDIO*/
