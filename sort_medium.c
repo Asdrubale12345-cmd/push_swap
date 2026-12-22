@@ -6,7 +6,7 @@
 /*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:10:37 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/21 16:26:00 by rpassann         ###   ########.fr       */
+/*   Updated: 2026/12/22 11:57:41 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ gruppi(0-9,10-19,..) e sposti in b un gruppo prima di passare al successivo.).
 L'intervallo accettato avanza a ogni pb, quindi trovi prima un elemento utile.*/
 
 //assegna a ogni nodo la posizione che avrà nello stack ordinato
-static int	set_index(t_stack *a)
+int	set_index(t_stack *a)
 {
 	t_stack	*node;
 	t_stack	*temp;
@@ -43,7 +43,7 @@ static int	set_index(t_stack *a)
 
 /*serve a svuotare a, mettendo in b gli elementi in un ordine 
 quasi utile per il ritorno.*/
-static void	push_to_b(t_stack **a, t_stack **b, int width)
+void	push_to_b(t_stack **a, t_stack **b, int width)
 {
 	int	c;
 
@@ -68,7 +68,7 @@ static void	push_to_b(t_stack **a, t_stack **b, int width)
 
 //Porta in cima a b l'elemento più grande, senza spostarlo in a
 //cerca pos di max e decide il verso in cui oridnare
-static void	max_to_top(t_stack **b, int size)
+void	max_to_top(t_stack **b, int size)
 {
 	t_stack	*node;
 	int		pos;
