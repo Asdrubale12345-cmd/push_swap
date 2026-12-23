@@ -1,4 +1,5 @@
 NAME		= push_swap
+BONUS_NAME	= checker
 
 CC			= cc
 CFLAGS		= -Wall -Wextra -Werror
@@ -6,54 +7,64 @@ CFLAGS		= -Wall -Wextra -Werror
 LIBFT_DIR	= libft
 LIBFT		= $(LIBFT_DIR)/libft.a
 
-INCLUDES	= -I. -I$(LIBFT_DIR)
+SRCS		= bench_utils.c \
+			benchmark.c \
+			disorder.c \
+			flags.c \
+			main.c \
+			parsing_utils.c \
+			position_utils.c \
+			push_operations.c \
+			reverse_rotate_operations.c \
+			rotate_operations.c \
+			sort_adaptive.c \
+			sort_complex.c \
+			sort_medium.c \
+			sort_simple.c \
+			sort_small.c \
+			sort_utils.c \
+			stack_init.c \
+			stack_utils.c \
+			strategy.c \
+			swap_operations.c
 
-# File nuovi (strategie, flag, benchmark) e operazioni modificate
-SRCS		= main.c \
-			  run.c \
-			  flags.c \
-			  strategy.c \
-			  bench_utils.c \
-			  bench.c \
-			  small.c \
-			  swap.c \
-			  rotate.c \
-			  revrotate.c \
-			  push.c \
-			  stack_utils.c \
-			  parse.c \
-			  disorder.c \
-			  sort_simple.c \
-			  sort_medium.c \
-			  sort_radix.c
-# ^ da "push.c" in poi: sostituisci con i nomi REALI dei tuoi file
-#   (pa/pb, funzioni ft_stack_*, parsing, ft_disorder, i tre algoritmi)
+BONUS_SRCS	= checker_bonus.c \
+			parse_bonus.c \
+			operations_bonus.c \
+			instructions_bonus.c
 
-OBJ_DIR		= obj
-OBJS		= $(addprefix $(OBJ_DIR)/, $(SRCS:.c=.o))
+OBJS		= $(SRCS:.c=.o)
+BONUS_OBJS	= $(BONUS_SRCS:.c=.o)
 
 all: $(NAME)
 
 $(NAME): $(OBJS) $(LIBFT)
 	$(CC) $(CFLAGS) $(OBJS) $(LIBFT) -o $(NAME)
 
-$(OBJ_DIR)/%.o: %.c push_swap.h
-	@mkdir -p $(OBJ_DIR)
-	$(CC) $(CFLAGS) $(INCLUDES) -c $< -o $@
+bonus: $(BONUS_NAME)
+
+$(BONUS_NAME): $(BONUS_OBJS)
+	$(CC) $(CFLAGS) $(BONUS_OBJS) -o $(BONUS_NAME)
 
 $(LIBFT): FORCE
 	$(MAKE) -C $(LIBFT_DIR)
 
-FORCE:
+$(OBJS): %.o: %.c push_swap.h
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(BONUS_OBJS): %.o: %.c checker_bonus.h
+	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
 	$(MAKE) -C $(LIBFT_DIR) clean
-	rm -rf $(OBJ_DIR)
+	rm -f $(OBJS) $(BONUS_OBJS)
 
 fclean: clean
 	$(MAKE) -C $(LIBFT_DIR) fclean
-	rm -f $(NAME)
+	rm -f $(NAME) $(BONUS_NAME)
 
 re: fclean all
 
-.PHONY: all clean fclean re FORCE
+FORCE:
+
+.PHONY: all bonus clean fclean re FORCE

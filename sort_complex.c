@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_complex.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
+/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:10:57 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/22 13:16:21 by rpassann         ###   ########.fr       */
+/*   Updated: 2026/12/23 14:17:50 by fvaccaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,11 +18,15 @@ numeri. Usi il campo indice (da 0 a n−1). A ogni passaggio, per ogni bit:
 2. Se il bit è 0, pb; se è 1, ra.
 3. Alla fine riporta tutto in a con pa.
 Gli elementi con lo stesso bit restano nel loro ordine relativo, e quelli
-con bit 0 finiscono sopra quelli con bit 1. Con pb e poi pa l’ordine in b 
+con bit 0 finiscono sopra quelli con bit 1. Con pb e poi pa l’ordine in b
 si inverte due volte, quindi torna quello iniziale.*/
 
 /*L'operatore >> sposta i bit verso destra di bits posizioni:
 6 >> 1 = 0110 (6) -> 0011(3), e' come levare l'ultima cifra */
+// per vedere se il bit numero bit dell'indice della cima di a vale 0 o 1
+/*calcolo quanti bit servono per scrivere l'indice più grande
+	size - 1 = 4, cioè 100, quindi bits = 3 (bit 0, 1, 2).*/
+
 void	radix_pass(t_stack **a, t_stack **b, int size, int bit)
 {
 	int	i;
@@ -30,7 +34,6 @@ void	radix_pass(t_stack **a, t_stack **b, int size, int bit)
 	int	last_bit;
 
 	i = 0;
-	//per vedere se il bit numero bit dell'indice della cima di a vale 0 o 1
 	while (i < size)
 	{
 		shifted = (*a)->indice >> bit;
@@ -55,8 +58,6 @@ void	radix_lsd_sort(t_stack **a, t_stack **b)
 		return ;
 	size = set_index(*a);
 	bits = 0;
-	/*calcolo quanti bit servono per scrivere l'indice più grande
-	size - 1 = 4, cioè 100, quindi bits = 3 (bit 0, 1, 2).*/
 	while (((size - 1) >> bits) != 0)
 		bits++;
 	bit = 0;
