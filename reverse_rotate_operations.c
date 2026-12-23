@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   reverse_rotate_operations.c                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 12:32:59 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:38:51 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/23 12:40:20 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,13 +32,19 @@ static int	reverse_rotate_stack(t_stack **stack)
 void	rra(t_stack **a)
 {
 	if (reverse_rotate_stack(a))
+	{
+		(*a)->bench->rra++;
 		write(1, "rra\n", 4);
+	}
 }
 
 void	rrb(t_stack **b)
 {
 	if (reverse_rotate_stack(b))
+	{
+		(*b)->bench->rrb++;
 		write(1, "rrb\n", 4);
+	}
 }
 
 void	rrr(t_stack **a, t_stack **b)
@@ -51,7 +57,10 @@ void	rrr(t_stack **a, t_stack **b)
 	if (reverse_rotate_stack(b))
 		cambiato = 1;
 	if (cambiato)
+	{
+		stack_bench(*a, *b)->rrr++;
 		write(1, "rrr\n", 4);
+	}
 }
 /* contrario di rotate e basta, l'ultimo  diventa il primo
-e tutti gli altri fanno +1 in basso es 1 2 5 diventa 5 1 2*/
+e tutti gli altri fanno +1 in basso es 1 2 5 diventa 5 1 2*/ 

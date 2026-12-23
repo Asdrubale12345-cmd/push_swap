@@ -24,7 +24,7 @@ static int	finish(t_stacks *s, int status)
 		write(2, "Error\n", 6);
 	return (status);
 }
-
+/*
 int	main(int ac, char **av)
 {
 	t_stacks	s;
@@ -42,4 +42,4 @@ int	main(int ac, char **av)
 	else
 		write(1, "KO\n", 3);
 	return (finish(&s, 0));
-}
+}*/

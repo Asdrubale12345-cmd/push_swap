@@ -29,6 +29,7 @@ void	pa(t_stack **a, t_stack **b)
 	if (!b || !*b)
 		return ;
 	push_stack(b, a);
+	(*a)->bench->pa++;
 	write(1, "pa\n", 3);
 }
 
@@ -37,6 +38,7 @@ void	pb(t_stack **a, t_stack **b)
 	if (!a || !*a)
 		return ;
 	push_stack(a, b);
+	(*b)->bench->pb++;
 	write(1, "pb\n", 3);
 }
 /*mette  il primo elemento di a e lo mette in b sopra

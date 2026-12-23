@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   swap_operations.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fvaccaro <fvaccaro@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 17:10:22 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/17 12:34:17 by fvaccaro         ###   ########.fr       */
+/*   Updated: 2026/12/23 12:39:52 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,6 +33,7 @@ void	sa(t_stack **a)
 	if (!a || !*a || !(*a)->next)
 		return ;
 	swap_stack(a);
+	(*a)->bench->sa++;
 	write(1, "sa\n", 3);
 }
 
@@ -41,6 +42,7 @@ void	sb(t_stack **b)
 	if (!b || !*b || !(*b)->next)
 		return ;
 	swap_stack(b);
+	(*b)->bench->sb++;
 	write(1, "sb\n", 3);
 }
 
@@ -60,7 +62,8 @@ void	ss(t_stack **a, t_stack **b)
 		cambiato = 1;
 	}
 	if (cambiato)
+	{
+		stack_bench(*a, *b)->ss++;
 		write(1, "ss\n", 3);
+	}
 }
-
-/*funzione di swap ovvero scambia i primi 2 in alto*/

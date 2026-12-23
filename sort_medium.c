@@ -6,7 +6,7 @@
 /*   By: rpassann <rpassann@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:10:37 by fvaccaro          #+#    #+#             */
-/*   Updated: 2026/12/22 11:57:41 by rpassann         ###   ########.fr       */
+/*   Updated: 2026/12/23 12:48:39 by rpassann         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,7 +88,7 @@ void	max_to_top(t_stack **b, int size)
 			rrb(b);
 }
 
-void	range_based_sorting(t_stack **a, t_stack **b)
+void	range_based_sort(t_stack **a, t_stack **b)
 {
 	t_stack	*node;
 	int		size;
